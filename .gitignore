@@ -1,0 +1,19 @@
+# Build .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Build Java / IntelliJ
+out/
+*.class
+*.iml
+.idea/
+
+# Editores e sistema
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Pacotes de entrega do Moodle
+*.zip
