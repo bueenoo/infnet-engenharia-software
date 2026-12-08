@@ -17,3 +17,6 @@ Thumbs.db
 
 # Pacotes de entrega do Moodle
 *.zip
+__pycache__/
+*.pyc
+*.db
